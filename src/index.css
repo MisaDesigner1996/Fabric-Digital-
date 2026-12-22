@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fabric-red: #de353b;
+  --color-fabric-crimson: #dc343a;
+  --color-fabric-dark: #1e1e1e;
+  --color-fabric-charcoal: #333335;
+  --color-fabric-slate: #444646;
+  --color-fabric-muted: #666666;
+  --color-fabric-surface: #f9f9fb;
+  --color-fabric-canvas: #f4f4f6;
+  --color-fabric-border: #d9d9d9;
+
+  --font-display: "Raleway", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-fabric-canvas);
+    color: var(--color-fabric-dark);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Smooth focus rings & reduced-motion support */
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid #de353b;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
